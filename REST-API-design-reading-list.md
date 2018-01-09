@@ -1,0 +1,2 @@
+- [changing records: PUT vs PATCH vs JSON-PATCH](https://blog.apisyouwonthate.com/put-vs-patch-vs-json-patch-208b3bfda7ac)
+- [How to use HTTP status codes and provide error messages](https://philsturgeon.uk/http/2015/09/23/http-status-codes-are-not-enough/)
